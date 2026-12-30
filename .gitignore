@@ -1,2 +1,5 @@
-/slprj
+/slprj/
 *.slxc
+*.autosave
+*.asv
+*.pdf
